@@ -141,7 +141,7 @@ msgstr "Tanıma uymayan ürün"
 #. module: rma_reason
 #: model:ir.model,name:rma_reason.model_rma
 msgid "RMA"
-msgstr "RMA"
+msgstr "İadeler"
 
 #. module: rma_reason
 #: model:ir.model.fields,field_description:rma_reason.field_stock_return_picking__rma_reason_id
